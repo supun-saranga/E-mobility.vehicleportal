@@ -8,7 +8,6 @@
 ![EV](https://img.shields.io/badge/EV-Ready-b4ffd9?style=for-the-badge&logo=tesla&logoColor=black)
 
 ### ⚡ Mobile-First Citizen & EV Driver Digital Vehicle Portal
-**for the National E-Mobility Ecosystem**
 
 </div>
 
